@@ -16,3 +16,7 @@ Currently building [Varenna XR](https://www.varennaxr.com/), an autonomous QA ag
 <p>
   <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,django,postgres,docker,unity,aws,githubactions&theme=dark" alt="Tech Stack" />
 </p>
+<p>
+  <img src="https://img.shields.io/badge/LangChain-011627?style=for-the-badge&logo=langchain&logoColor=7FDBCA" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-011627?style=for-the-badge&logo=langgraph&logoColor=82AAFF" alt="LangGraph" />
+</p>
