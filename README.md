@@ -7,8 +7,8 @@ Currently building [Varenna XR](https://www.varennaxr.com/), an autonomous QA ag
 ### GitHub Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=ruizhengu&show_icons=true&theme=nightowl&hide_border=true" height="175" alt="Ruizhen's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ruizhengu&layout=compact&theme=nightowl&hide_border=true&langs_count=8&hide=tex" height="175" alt="Top Languages" />
+  <img src="https://github-readme-stats-delta-two-34.vercel.app/api?username=ruizhengu&show_icons=true&theme=nightowl&hide_border=true" height="175" alt="Ruizhen's GitHub Stats" />
+  <img src="https://github-readme-stats-delta-two-34.vercel.app/api/top-langs/?username=ruizhengu&layout=compact&theme=nightowl&hide_border=true&langs_count=8&hide=tex" height="175" alt="Top Languages" />
 </p>
 
 ### Tech Stack
